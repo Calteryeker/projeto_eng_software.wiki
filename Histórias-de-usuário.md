@@ -1,4 +1,3 @@
-# Histórias de usuário 
 
 > Como usuário, eu tenho interesse em organizar as minhas despesas com materiais escolares, viagens, supermercado, entre outras. Dessa forma eu posso manter um registro organizado dessas despesas gerais.
 
