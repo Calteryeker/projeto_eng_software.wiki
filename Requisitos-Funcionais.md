@@ -1,5 +1,3 @@
-# Requisitos Funcionais
-
 **[RF001] Login do Usuário**
 
 [ ] Desejável [X] Essencial [ ] Importante
