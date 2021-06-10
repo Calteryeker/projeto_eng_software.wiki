@@ -7,7 +7,7 @@ O usuário deve poder acessar o serviço através de um login e senha.
 
 ***
 
-**[RF002] Gerenciar registro de despesas**
+## **[RF002] Gerenciar registro de despesas**
 
 [ ] Desejável [X] Essencial [ ] Importante
 
@@ -16,7 +16,7 @@ O usuário deve poder atualizar, remover e/ou adicionar uma despesa, assim como 
 
 ***
 
-**[RF003] Visualizar registro de despesas**
+## **[RF003] Visualizar registro de despesas**
 
 [ ] Desejável [ ] Essencial [X] Importante
 
@@ -26,7 +26,7 @@ Obs: A visão geral corresponde a algo semelhante a um extrato bancário e, pela
 
 ***
 
-**[RF004] Gerenciar metas financeiras e planos de gastos**
+## **[RF004] Gerenciar metas financeiras e planos de gastos**
 
 [ ] Desejável [ ] Essencial [X] Importante
 
